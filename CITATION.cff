@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MacroPulse: Inflation Nowcasting & Oil Pass-Through for US and Gulf Markets"
+version: 1.0.0
+date-released: "2026-12-16"
+type: software
+license: MIT
+keywords:
+  - macroeconomics
+  - inflation nowcasting
+  - oil prices
+  - GCC
+  - reproducible research
+  - panel econometrics
+authors:
+  - name: "MacroPulse Project"
+repository-code: "https://github.com/<you>/macropulse"
+abstract: >-
+  A production-grade, fully reproducible macro-analysis pipeline on real data
+  (FRED + World Bank WDI): out-of-sample US inflation nowcasting with
+  conformal prediction intervals and Diebold-Mariano evaluation, mean-group
+  oil pass-through across 20 countries (incl. 6 GCC economies), and
+  Brent-shock scenario outputs designed for pricing and strategy decisions.

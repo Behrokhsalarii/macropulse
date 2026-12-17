@@ -1,0 +1,151 @@
+{
+  "_meta": {
+    "project": "MacroPulse v1.0",
+    "created": "2026-12-16T20:47:34Z",
+    "note": "Raw files are committed as downloaded. Re-downloading on a later date is expected to differ (source revisions); compare SHA-256 before overwriting."
+  },
+  "fred_CPIAUCSL.csv": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL&cosd=1990-01-01",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "4ae01c8df152e90f3ed0ca5f8d06d238e2a8dfd19e497ef6053327ff396614ed",
+    "n_rows": 443,
+    "note": "US CPI, all urban consumers, index 1982-84=100 (NSA)"
+  },
+  "fred_CPILFESL.csv": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPILFESL&cosd=1990-01-01",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "aa0a9528d678ff52ac70376688c27b9d9281b8c29c24989bc003176b95ed46e5",
+    "n_rows": 443,
+    "note": "US CPI less food & energy, index 1982-84=100 (NSA)"
+  },
+  "fred_PPIACO.csv": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PPIACO&cosd=1990-01-01",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "beca7276d3d85e76b0bd0a139b623d301f9f0619295892c22496a12d5f9263df",
+    "n_rows": 443,
+    "note": "US PPI, all commodities, index 1982=100 (NSA)"
+  },
+  "fred_UNRATE.csv": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=UNRATE&cosd=1990-01-01",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "18e720857e484eb59b415531676276eabbc48c87f76d483b58fb8f7bd1d0d793",
+    "n_rows": 443,
+    "note": "US civilian unemployment rate, percent (SA)"
+  },
+  "fred_PAYEMS.csv": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=PAYEMS&cosd=1990-01-01",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "bf44e387af5b52296a13c133c82aeeb44fbc21ed1b85836f276da3e7f8ee05b9",
+    "n_rows": 443,
+    "note": "US all employees, total nonfarm, thousands (SA)"
+  },
+  "fred_FEDFUNDS.csv": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=FEDFUNDS&cosd=1990-01-01",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "0576076247d853484116d6ccb105d15e0a24f37ff2348ee7712b41c89c05e33e",
+    "n_rows": 443,
+    "note": "Effective federal funds rate, percent (SA)"
+  },
+  "fred_DGS10.csv": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10&cosd=1990-01-01",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "c284aa6a789807b0eaa16a9b278116599adb45af3d00a3f701c93b141ad5a73a",
+    "n_rows": 9640,
+    "note": "10-year Treasury constant maturity yield, percent"
+  },
+  "fred_T10YIE.csv": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=T10YIE&cosd=1990-01-01",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "aa61ac8cee25eb6ea9f007e5e5ecfae57f6d93f70eeeced0dd65633e5dae14d5",
+    "n_rows": 6249,
+    "note": "10-year breakeven inflation expectation, percent"
+  },
+  "fred_GASREGW.csv": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=GASREGW&cosd=1990-01-01",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "415869c11cf3084e9dbdd6ad3dfb8dd5019c7bbc93bb629036b4b5484a8a28f0",
+    "n_rows": 1896,
+    "note": "US regular gasoline retail price, USD/gallon (weekly, averaged to month)"
+  },
+  "fred_DCOILWTICO.csv": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO&cosd=1990-01-01",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "f30672fa63b5edb484f77d5539bc18dc9c81280c8b1e71f48612c10f39a6ae6b",
+    "n_rows": 9636,
+    "note": "Crude oil WTI spot price, USD/barrel (daily, averaged to month)"
+  },
+  "fred_DCOILBRENTEU.csv": {
+    "source": "FRED (Federal Reserve Bank of St. Louis)",
+    "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU&cosd=1990-01-01",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "5ac8da48e4c5094dc5df95400822269a989baedc532f717f25310e704121803b",
+    "n_rows": 9636,
+    "note": "Crude oil Brent spot price, USD/barrel (daily, averaged to month)"
+  },
+  "wb_FP_CPI_TOTL_ZG.csv": {
+    "source": "World Bank (WDI bulk export, API v2)",
+    "url": "https://api.worldbank.org/v2/en/indicator/FP.CPI.TOTL.ZG?downloadformat=csv",
+    "downloaded_at_utc": "2026-12-16T20:47:34Z",
+    "sha256": "1afbe8fdd62aa9fa1c9677fb87c5fd35b74d1b9d0e9d48495dce1b3a20af751f",
+    "n_rows": 271,
+    "note": "Inflation, consumer prices (annual %)"
+  },
+  "wb_NY_GDP_MKTP_KD_ZG.csv": {
+    "source": "World Bank (WDI bulk export, API v2)",
+    "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.MKTP.KD.ZG?downloadformat=csv",
+    "downloaded_at_utc": "2026-12-16T20:47:35Z",
+    "sha256": "ad94dfc94b9ae536e95756b7b4ac4690e7f2c26e95485cb8ddab7542c35632d8",
+    "n_rows": 271,
+    "note": "GDP growth (annual %)"
+  },
+  "wb_NY_GDP_PCAP_CD.csv": {
+    "source": "World Bank (WDI bulk export, API v2)",
+    "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PCAP.CD?downloadformat=csv",
+    "downloaded_at_utc": "2026-12-16T20:47:35Z",
+    "sha256": "8423559db53c7edd6f02c20e03447f0a2c8f5260f08701c960a38bebb488c4b9",
+    "n_rows": 271,
+    "note": "GDP per capita (current US$)"
+  },
+  "wb_SL_UEM_TOTL_ZS.csv": {
+    "source": "World Bank (WDI bulk export, API v2)",
+    "url": "https://api.worldbank.org/v2/en/indicator/SL.UEM.TOTL.ZS?downloadformat=csv",
+    "downloaded_at_utc": "2026-12-16T20:47:36Z",
+    "sha256": "72b0d7e18cdc144a336db696631079e825ad0fd648ad9274689a50c89b092d7b",
+    "n_rows": 271,
+    "note": "Unemployment, total (% of labor force, ILO modeled)"
+  },
+  "wb_NE_EXP_GNFS_ZS.csv": {
+    "source": "World Bank (WDI bulk export, API v2)",
+    "url": "https://api.worldbank.org/v2/en/indicator/NE.EXP.GNFS.ZS?downloadformat=csv",
+    "downloaded_at_utc": "2026-12-16T20:47:36Z",
+    "sha256": "2744fed580035f7e57641a7750908a455f3467b94b5aeb689c28f29a5903a29b",
+    "n_rows": 271,
+    "note": "Exports of goods & services (% of GDP)"
+  },
+  "wb_NY_GDP_PETR_RT_ZS.csv": {
+    "source": "World Bank (WDI bulk export, API v2)",
+    "url": "https://api.worldbank.org/v2/en/indicator/NY.GDP.PETR.RT.ZS?downloadformat=csv",
+    "downloaded_at_utc": "2026-12-16T20:47:37Z",
+    "sha256": "c001064fd84fbd154f552bab1b8415dae88ea30c7a9258e77d445bd1e94ad6d7",
+    "n_rows": 271,
+    "note": "Oil rents (% of GDP)"
+  },
+  "wb_PA_NUS_FCRF.csv": {
+    "source": "World Bank (WDI bulk export, API v2)",
+    "url": "https://api.worldbank.org/v2/en/indicator/PA.NUS.FCRF?downloadformat=csv",
+    "downloaded_at_utc": "2026-12-16T20:47:37Z",
+    "sha256": "897cb6de86cf03bdbb69b596508f2775a289b4c04496f24bfbd8035289f1bdc5",
+    "n_rows": 271,
+    "note": "Official exchange rate (LCU per US$, period average)"
+  }
+}

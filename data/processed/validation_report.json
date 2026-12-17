@@ -1,0 +1,37 @@
+[
+  {
+    "check": "us_monthly_index_unique",
+    "status": "PASS",
+    "detail": "rows=444 span=1990-01..2026-12"
+  },
+  {
+    "check": "us_cpi_yoy_range",
+    "status": "PASS",
+    "detail": "min=-1.96 max=8.98 (historical bounds sanity)"
+  },
+  {
+    "check": "us_no_future_dates",
+    "status": "PASS",
+    "detail": "last=2026-12-01"
+  },
+  {
+    "check": "oil_positive_prices",
+    "status": "PASS",
+    "detail": "brent min=9.83 max=132.72"
+  },
+  {
+    "check": "wb_key_unique",
+    "status": "PASS",
+    "detail": "rows=720 countries=20"
+  },
+  {
+    "check": "wb_inflation_range",
+    "status": "PASS",
+    "detail": "min=-4.9 max=2947.7 (hyperinflation episodes admitted)"
+  },
+  {
+    "check": "gcc_coverage",
+    "status": "PASS",
+    "detail": "GCC inflation coverage within window: ARE=50%, BHR=100%, KWT=100%, OMN=69%, QAT=97%, SAU=100%"
+  }
+]

@@ -1,0 +1,1360 @@
+{
+  "project": "MacroPulse v1.0",
+  "seed": 42,
+  "data_summary": {
+    "us_span": "1990-01..2026-12",
+    "oil_span": "1990-01..2026-12",
+    "wb_rows": 720
+  },
+  "rq1": {
+    "mase_scale": 0.274106633573183,
+    "lag_selection": {
+      "ar_short": {
+        "val_mase": 1.7435064544053216,
+        "val_wmape": 18.760340023657232,
+        "lags": [
+          1,
+          2,
+          3,
+          12
+        ]
+      },
+      "ar_long": {
+        "val_mase": 1.7578627400398354,
+        "val_wmape": 18.91481539098364,
+        "lags": [
+          1,
+          2,
+          3,
+          6,
+          12
+        ]
+      }
+    },
+    "chosen_lag_set": "ar_short",
+    "models": {
+      "rw": {
+        "1": {
+          "test": {
+            "n": 51,
+            "rmse": 0.6643247818881116,
+            "mae": 0.5274111600840677,
+            "wmape": 12.064133710959887,
+            "mase": 1.9241094358384276,
+            "coverage": 0.9215686274509803,
+            "coverage_ci": [
+              0.8111939930574618,
+              0.978216437943731
+            ],
+            "pi_halfwidth": 1.2958386607060612
+          },
+          "val": {
+            "n": 60,
+            "rmse": 0.7372913473306713,
+            "mae": 0.5042369923010773,
+            "wmape": 19.793942475268516,
+            "mase": 1.8395650835879989
+          }
+        },
+        "3": {
+          "test": {
+            "n": 50,
+            "rmse": 1.0063749360202203,
+            "mae": 0.7456885503514014,
+            "wmape": 17.88516027418518,
+            "mase": 2.7204323391623135,
+            "coverage": 0.98,
+            "coverage_ci": [
+              0.8935304542885001,
+              0.9994937720169592
+            ],
+            "pi_halfwidth": 2.401566673260347
+          },
+          "val": {
+            "n": 60,
+            "rmse": 1.202231623715613,
+            "mae": 0.8435015137081616,
+            "wmape": 30.840296456584085,
+            "mase": 3.07727508346841
+          }
+        },
+        "6": {
+          "test": {
+            "n": 47,
+            "rmse": 1.5094613069680567,
+            "mae": 1.0072279774014457,
+            "wmape": 26.31539764487329,
+            "mase": 3.6745844647080697,
+            "coverage": 0.9787234042553191,
+            "coverage_ci": [
+              0.8870622828535999,
+              0.9994614682946577
+            ],
+            "pi_halfwidth": 3.681398811778447
+          },
+          "val": {
+            "n": 60,
+            "rmse": 1.708376635852275,
+            "mae": 1.2481289790281709,
+            "wmape": 40.660098181842024,
+            "mase": 4.553443171943288
+          }
+        },
+        "12": {
+          "test": {
+            "n": 44,
+            "rmse": 2.4208357726386387,
+            "mae": 1.7538909217880927,
+            "wmape": 53.32787852339132,
+            "mase": 6.398571603046689,
+            "coverage": 0.9772727272727273,
+            "coverage_ci": [
+              0.8797584177936526,
+              0.9994247607866369
+            ],
+            "pi_halfwidth": 5.671584060833701
+          },
+          "val": {
+            "n": 60,
+            "rmse": 2.750798104614539,
+            "mae": 1.8892659541858023,
+            "wmape": 51.95370291476253,
+            "mase": 6.8924488603497895
+          }
+        }
+      },
+      "ar": {
+        "1": {
+          "test": {
+            "n": 51,
+            "rmse": 0.6439742140780941,
+            "mae": 0.48445662511849386,
+            "wmape": 11.081581022400576,
+            "mase": 1.767402046434422,
+            "coverage": 0.9803921568627451,
+            "coverage_ci": [
+              0.8955251036044829,
+              0.9995036955922623
+            ],
+            "pi_halfwidth": 1.5665357234355994
+          },
+          "val": {
+            "n": 60,
+            "rmse": 0.7032401037655982,
+            "mae": 0.47790668483015897,
+            "wmape": 18.760340023657232,
+            "mase": 1.7435064544053216
+          }
+        },
+        "3": {
+          "test": {
+            "n": 50,
+            "rmse": 0.8588296177810129,
+            "mae": 0.6422201037162469,
+            "wmape": 15.403494502974596,
+            "mase": 2.342957174528877,
+            "coverage": 1.0,
+            "coverage_ci": [
+              0.9288782635358024,
+              1.0
+            ],
+            "pi_halfwidth": 2.9257250892898465
+          },
+          "val": {
+            "n": 60,
+            "rmse": 1.3184250560630562,
+            "mae": 0.8883439159884685,
+            "wmape": 32.479834688199574,
+            "mase": 3.2408698191949883
+          }
+        },
+        "6": {
+          "test": {
+            "n": 47,
+            "rmse": 0.9431038512152603,
+            "mae": 0.6222940346002473,
+            "wmape": 16.258399627447183,
+            "mase": 2.2702625853602436,
+            "coverage": 1.0,
+            "coverage_ci": [
+              0.9245142663089414,
+              1.0
+            ],
+            "pi_halfwidth": 3.945468252092173
+          },
+          "val": {
+            "n": 60,
+            "rmse": 1.9612222064579496,
+            "mae": 1.2978617045346281,
+            "wmape": 42.28023322871646,
+            "mase": 4.734878859427951
+          }
+        },
+        "12": {
+          "test": {
+            "n": 44,
+            "rmse": 0.8616738206292122,
+            "mae": 0.652020215632165,
+            "wmape": 19.824981372603606,
+            "mase": 2.3787100922462128,
+            "coverage": 1.0,
+            "coverage_ci": [
+              0.9195800602364241,
+              1.0
+            ],
+            "pi_halfwidth": 6.058997892631312
+          },
+          "val": {
+            "n": 60,
+            "rmse": 2.8935557234472027,
+            "mae": 1.965307302819658,
+            "wmape": 54.04479529241763,
+            "mase": 7.169864067864472
+          }
+        }
+      },
+      "ar_2003": {
+        "1": {
+          "test": {
+            "n": 51,
+            "rmse": 0.6624472311250231,
+            "mae": 0.4924243224136673,
+            "wmape": 11.263836106881733,
+            "mase": 1.7964699211929005,
+            "coverage": 0.9607843137254902,
+            "coverage_ci": [
+              0.8654135088703359,
+              0.9952150073052927
+            ],
+            "pi_halfwidth": 1.641833844689935
+          },
+          "val": {
+            "n": 60,
+            "rmse": 0.6966872112689955,
+            "mae": 0.4785866105698457,
+            "wmape": 18.787030669493028,
+            "mase": 1.7459869698559087
+          }
+        },
+        "3": {
+          "test": {
+            "n": 50,
+            "rmse": 0.8698806781963594,
+            "mae": 0.6619950505766995,
+            "wmape": 15.877791840443463,
+            "mase": 2.4151004371806097,
+            "coverage": 1.0,
+            "coverage_ci": [
+              0.9288782635358024,
+              1.0
+            ],
+            "pi_halfwidth": 3.061295433844263
+          },
+          "val": {
+            "n": 60,
+            "rmse": 1.3356805700865486,
+            "mae": 0.8937022509126805,
+            "wmape": 32.675747362795605,
+            "mase": 3.260418178365878
+          }
+        },
+        "6": {
+          "test": {
+            "n": 47,
+            "rmse": 0.9467037036529573,
+            "mae": 0.6439485834665419,
+            "wmape": 16.824158400060945,
+            "mase": 2.3492630407086295,
+            "coverage": 1.0,
+            "coverage_ci": [
+              0.9245142663089414,
+              1.0
+            ],
+            "pi_halfwidth": 3.9390476285378204
+          },
+          "val": {
+            "n": 60,
+            "rmse": 1.9945035737926378,
+            "mae": 1.3077975997131568,
+            "wmape": 42.60391329726036,
+            "mase": 4.771127143714278
+          }
+        },
+        "12": {
+          "test": {
+            "n": 44,
+            "rmse": 0.8314983211315339,
+            "mae": 0.63510953680044,
+            "wmape": 19.310804227786118,
+            "mase": 2.317016295889365,
+            "coverage": 1.0,
+            "coverage_ci": [
+              0.9195800602364241,
+              1.0
+            ],
+            "pi_halfwidth": 6.222870990529101
+          },
+          "val": {
+            "n": 60,
+            "rmse": 2.9474786131113264,
+            "mae": 1.9670352843152932,
+            "wmape": 54.092313767552135,
+            "mase": 7.176168116303978
+          }
+        }
+      },
+      "arx": {
+        "1": {
+          "test": {
+            "n": 51,
+            "rmse": 0.7922985441717747,
+            "mae": 0.5858731046331419,
+            "wmape": 13.401406733264405,
+            "mase": 2.1373911933317777,
+            "coverage": 0.9215686274509803,
+            "coverage_ci": [
+              0.8111939930574618,
+              0.978216437943731
+            ],
+            "pi_halfwidth": 1.491136207727389
+          },
+          "val": {
+            "n": 60,
+            "rmse": 0.7495959825681013,
+            "mae": 0.6081615235958957,
+            "wmape": 23.873524548038386,
+            "mase": 2.2187041432309016
+          }
+        },
+        "3": {
+          "test": {
+            "n": 50,
+            "rmse": 1.053691853389617,
+            "mae": 0.7170808337662384,
+            "wmape": 17.199011082323523,
+            "mase": 2.6160652313246078,
+            "coverage": 0.94,
+            "coverage_ci": [
+              0.8345180533962271,
+              0.9874514121646659
+            ],
+            "pi_halfwidth": 2.478834101480767
+          },
+          "val": {
+            "n": 60,
+            "rmse": 1.3232640153135744,
+            "mae": 1.0392542308504245,
+            "wmape": 37.997452348704954,
+            "mase": 3.7914231308559585
+          }
+        },
+        "6": {
+          "test": {
+            "n": 47,
+            "rmse": 1.1733553946522868,
+            "mae": 0.7642228547216532,
+            "wmape": 19.96651082229129,
+            "mase": 2.788049470964793,
+            "coverage": 0.9574468085106383,
+            "coverage_ci": [
+              0.854594754511786,
+              0.9948044168232562
+            ],
+            "pi_halfwidth": 3.735140373621234
+          },
+          "val": {
+            "n": 60,
+            "rmse": 1.8354070073182864,
+            "mae": 1.3236476104840886,
+            "wmape": 43.12025656382817,
+            "mase": 4.828951394679368
+          }
+        },
+        "12": {
+          "test": {
+            "n": 44,
+            "rmse": 1.484582113963306,
+            "mae": 1.2631239827638239,
+            "wmape": 38.405878881075544,
+            "mase": 4.608148173205687,
+            "coverage": 1.0,
+            "coverage_ci": [
+              0.9195800602364241,
+              1.0
+            ],
+            "pi_halfwidth": 5.132907783155698
+          },
+          "val": {
+            "n": 60,
+            "rmse": 2.6812818092089628,
+            "mae": 1.8162502339443263,
+            "wmape": 49.94581353892932,
+            "mase": 6.626071796468985
+          }
+        }
+      }
+    },
+    "dm_tests": {
+      "ar_vs_rw_h1": {
+        "stat": 0.2957781222925742,
+        "p_value": 0.7673995317252382,
+        "mean_d": 0.026624627433188087,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_vs_rw_h1_abs": {
+        "stat": 0.2957781222925742,
+        "p_value": 0.7673995317252382,
+        "mean_d": 0.026624627433188087,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_vs_rw_h3": {
+        "stat": 0.7600372123961199,
+        "p_value": 0.44723234167303394,
+        "mean_d": 0.2752021994718219,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_vs_rw_h3_abs": {
+        "stat": 0.7600372123961199,
+        "p_value": 0.44723234167303394,
+        "mean_d": 0.2752021994718219,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_vs_rw_h6": {
+        "stat": 1.1054317350186769,
+        "p_value": 0.2689725590207379,
+        "mean_d": 1.3890285630566575,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_vs_rw_h6_abs": {
+        "stat": 1.1054317350186769,
+        "p_value": 0.2689725590207379,
+        "mean_d": 1.3890285630566575,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_vs_rw_h12": {
+        "stat": 1.5023580713245106,
+        "p_value": 0.1330046586469804,
+        "mean_d": 5.117964064929169,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_vs_rw_h12_abs": {
+        "stat": 1.5023580713245106,
+        "p_value": 0.1330046586469804,
+        "mean_d": 5.117964064929169,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_2003_vs_rw_h1": {
+        "stat": 0.026896595483918546,
+        "p_value": 0.9785422089467695,
+        "mean_d": 0.002491081805477154,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_2003_vs_rw_h1_abs": {
+        "stat": 0.026896595483918546,
+        "p_value": 0.9785422089467695,
+        "mean_d": 0.002491081805477154,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_2003_vs_rw_h3": {
+        "stat": 0.775427172995842,
+        "p_value": 0.4380872836809766,
+        "mean_d": 0.25609811755034423,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_2003_vs_rw_h3_abs": {
+        "stat": 0.775427172995842,
+        "p_value": 0.4380872836809766,
+        "mean_d": 0.25609811755034423,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_2003_vs_rw_h6": {
+        "stat": 1.1546450345826074,
+        "p_value": 0.248235816715209,
+        "mean_d": 1.3822255347234869,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_2003_vs_rw_h6_abs": {
+        "stat": 1.1546450345826074,
+        "p_value": 0.248235816715209,
+        "mean_d": 1.3822255347234869,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_2003_vs_rw_h12": {
+        "stat": 1.514810812205889,
+        "p_value": 0.12982032155951262,
+        "mean_d": 5.169056380042356,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "ar_2003_vs_rw_h12_abs": {
+        "stat": 1.514810812205889,
+        "p_value": 0.12982032155951262,
+        "mean_d": 5.169056380042356,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "arx_vs_rw_h1": {
+        "stat": -1.0514196764047377,
+        "p_value": 0.293065882716427,
+        "mean_d": -0.1864095672660264,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "arx_vs_rw_h1_abs": {
+        "stat": -1.0514196764047377,
+        "p_value": 0.293065882716427,
+        "mean_d": -0.1864095672660264,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "arx_vs_rw_h3": {
+        "stat": -0.15343387080295526,
+        "p_value": 0.8780561360719301,
+        "mean_d": -0.09747601004994305,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "arx_vs_rw_h3_abs": {
+        "stat": -0.15343387080295526,
+        "p_value": 0.8780561360719301,
+        "mean_d": -0.09747601004994305,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "arx_vs_rw_h6": {
+        "stat": 0.5996493143983814,
+        "p_value": 0.5487399742258141,
+        "mean_d": 0.9017105550740895,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "arx_vs_rw_h6_abs": {
+        "stat": 0.5996493143983814,
+        "p_value": 0.5487399742258141,
+        "mean_d": 0.9017105550740895,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "arx_vs_rw_h12": {
+        "stat": 1.2040817050815662,
+        "p_value": 0.2285580003248131,
+        "mean_d": 3.6564617849871563,
+        "p_holm": 1.0,
+        "beats_naive": false
+      },
+      "arx_vs_rw_h12_abs": {
+        "stat": 1.2040817050815662,
+        "p_value": 0.2285580003248131,
+        "mean_d": 3.6564617849871563,
+        "p_holm": 1.0,
+        "beats_naive": false
+      }
+    },
+    "robustness": {
+      "arx_core_cpi_h3": {
+        "test_mase": 0.9899237908508318,
+        "test_wmape": 6.730550415267238
+      },
+      "arx_core_cpi_h12": {
+        "test_mase": 1.338712918446328,
+        "test_wmape": 10.475525815802287
+      },
+      "arx_h3_2022-2023": {
+        "test_mase": 3.7946556072782336,
+        "test_wmape": 18.998239009378892,
+        "n": 24
+      },
+      "arx_h3_2024+": {
+        "test_mase": 1.5281356535212607,
+        "test_wmape": 14.131364715304933,
+        "n": 26
+      }
+    },
+    "common_test_n": {
+      "1": 51,
+      "3": 50,
+      "6": 47,
+      "12": 44
+    }
+  },
+  "rq2": {
+    "n_rows": 560,
+    "countries": 20,
+    "span": "1997-2025",
+    "mean_group": {
+      "spec": "per country: Δπ_t = a + b1·brent_yoy_t + b2·brent_yoy_{t-1} + u_t (HAC lag 2); pass-through = b1+b2; group estimator = mean of country slopes (Pesaran–Smith mean-group logic)",
+      "group_summary": {
+        "GCC": {
+          "mean_pass_through": 0.029143935617021156,
+          "se_across_countries": 0.00863493130698147,
+          "median": 0.032574464406994096,
+          "n_countries": 6,
+          "share_positive": 1.0
+        },
+        "Arab_nonGCC": {
+          "mean_pass_through": 0.03722256706178657,
+          "se_across_countries": 0.004844729345325147,
+          "median": 0.0384419769170699,
+          "n_countries": 3,
+          "share_positive": 1.0
+        },
+        "Other": {
+          "mean_pass_through": 0.02013038412573344,
+          "se_across_countries": 0.005432818892728917,
+          "median": 0.02642347361507947,
+          "n_countries": 11,
+          "share_positive": 0.8181818181818182
+        }
+      },
+      "gcc_vs_rest": {
+        "welch_t": 0.5434219591390679,
+        "p_value": 0.6013458665410646
+      },
+      "by_country": [
+        {
+          "country_code": "ARE",
+          "n_years": 15,
+          "b_short": 0.032156319782056006,
+          "b_lag": 0.00392985902467027,
+          "b_cum": 0.03608617880672628,
+          "se_cum": 0.011150333713481389,
+          "t_cum": 3.236331730869726,
+          "region_group": "GCC"
+        },
+        {
+          "country_code": "BHR",
+          "n_years": 28,
+          "b_short": 0.024351431644150053,
+          "b_lag": 0.007259865870313723,
+          "b_cum": 0.031611297514463774,
+          "se_cum": 0.0067662094557489555,
+          "t_cum": 4.6719359962475036,
+          "region_group": "GCC"
+        },
+        {
+          "country_code": "BRA",
+          "n_years": 28,
+          "b_short": 0.022469038804150177,
+          "b_lag": -0.017913725374180147,
+          "b_cum": 0.00455531342997003,
+          "se_cum": NaN,
+          "t_cum": NaN,
+          "region_group": "Other"
+        },
+        {
+          "country_code": "CHN",
+          "n_years": 28,
+          "b_short": 0.030971420039800558,
+          "b_lag": -0.006099151423494432,
+          "b_cum": 0.024872268616306127,
+          "se_cum": 0.0061707156182767104,
+          "t_cum": 4.0306943562004856,
+          "region_group": "Other"
+        },
+        {
+          "country_code": "DEU",
+          "n_years": 28,
+          "b_short": 0.028493668924878722,
+          "b_lag": 0.0069472377540641915,
+          "b_cum": 0.03544090667894291,
+          "se_cum": 0.00803389683822984,
+          "t_cum": 4.411421678990819,
+          "region_group": "Other"
+        },
+        {
+          "country_code": "EGY",
+          "n_years": 28,
+          "b_short": 0.03425675138226697,
+          "b_lag": 0.004185225534802929,
+          "b_cum": 0.0384419769170699,
+          "se_cum": 0.014729262518623146,
+          "t_cum": 2.609905069480923,
+          "region_group": "Arab (non-GCC)"
+        },
+        {
+          "country_code": "FRA",
+          "n_years": 28,
+          "b_short": 0.025028702314855655,
+          "b_lag": 0.004192884014419335,
+          "b_cum": 0.02922158632927499,
+          "se_cum": 0.007691508084556261,
+          "t_cum": 3.7992011459948745,
+          "region_group": "Other"
+        },
+        {
+          "country_code": "GBR",
+          "n_years": 28,
+          "b_short": 0.024024575605296108,
+          "b_lag": 0.007496688780302591,
+          "b_cum": 0.0315212643855987,
+          "se_cum": 0.009322596293125119,
+          "t_cum": 3.381168013125681,
+          "region_group": "Other"
+        },
+        {
+          "country_code": "IDN",
+          "n_years": 28,
+          "b_short": -0.05169986740177779,
+          "b_lag": 0.03338451499834554,
+          "b_cum": -0.018315352403432246,
+          "se_cum": 0.007511215536020985,
+          "t_cum": -2.4384005911691196,
+          "region_group": "Other"
+        },
+        {
+          "country_code": "IND",
+          "n_years": 28,
+          "b_short": -0.02484480895596354,
+          "b_lag": 0.021201561462717126,
+          "b_cum": -0.0036432474932464147,
+          "se_cum": 0.0036016924027933712,
+          "t_cum": -1.0115376566918415,
+          "region_group": "Other"
+        },
+        {
+          "country_code": "JOR",
+          "n_years": 28,
+          "b_short": 0.06349160049510062,
+          "b_lag": -0.01855413704966205,
+          "b_cum": 0.04493746344543857,
+          "se_cum": 0.010405433026876812,
+          "t_cum": 4.318653854132444,
+          "region_group": "Arab (non-GCC)"
+        },
+        {
+          "country_code": "JPN",
+          "n_years": 28,
+          "b_short": 0.014495178096705079,
+          "b_lag": 0.008424331384633724,
+          "b_cum": 0.022919509481338803,
+          "se_cum": NaN,
+          "t_cum": NaN,
+          "region_group": "Other"
+        },
+        {
+          "country_code": "KWT",
+          "n_years": 28,
+          "b_short": 0.024229571488481528,
+          "b_lag": -0.013341088783080336,
+          "b_cum": 0.010888482705401192,
+          "se_cum": 0.007219067901454088,
+          "t_cum": 1.5082948178404028,
+          "region_group": "GCC"
+        },
+        {
+          "country_code": "MAR",
+          "n_years": 28,
+          "b_short": 0.013906329179682372,
+          "b_lag": 0.01438193164316886,
+          "b_cum": 0.028288260822851234,
+          "se_cum": 0.010140619837562937,
+          "t_cum": 2.789598789421699,
+          "region_group": "Arab (non-GCC)"
+        },
+        {
+          "country_code": "OMN",
+          "n_years": 23,
+          "b_short": 0.05076959797650106,
+          "b_lag": -0.01723196667697664,
+          "b_cum": 0.03353763129952442,
+          "se_cum": 0.012611181110164927,
+          "t_cum": 2.659356883907745,
+          "region_group": "GCC"
+        },
+        {
+          "country_code": "QAT",
+          "n_years": 27,
+          "b_short": 0.07381888549332064,
+          "b_lag": -0.012281825615740148,
+          "b_cum": 0.061537059877580486,
+          "se_cum": 0.011918595237231516,
+          "t_cum": 5.163113492213406,
+          "region_group": "GCC"
+        },
+        {
+          "country_code": "SAU",
+          "n_years": 28,
+          "b_short": 0.011519999836778025,
+          "b_lag": -0.010317036338347215,
+          "b_cum": 0.0012029634984308101,
+          "se_cum": 0.0072093877060305745,
+          "t_cum": 0.1668607026675156,
+          "region_group": "GCC"
+        },
+        {
+          "country_code": "TUR",
+          "n_years": 28,
+          "b_short": 0.030259257817549096,
+          "b_lag": 0.008817464214767439,
+          "b_cum": 0.03907672203231653,
+          "se_cum": 0.01466095729118606,
+          "t_cum": 2.665359516176263,
+          "region_group": "Other"
+        },
+        {
+          "country_code": "USA",
+          "n_years": 27,
+          "b_short": 0.04261882933796862,
+          "b_lag": -0.013257048627049715,
+          "b_cum": 0.029361780710918908,
+          "se_cum": 0.00910134160614927,
+          "t_cum": 3.226093688328409,
+          "region_group": "Other"
+        },
+        {
+          "country_code": "ZAF",
+          "n_years": 28,
+          "b_short": 0.014213520182304793,
+          "b_lag": 0.012209953432774676,
+          "b_cum": 0.02642347361507947,
+          "se_cum": 0.009998985307883616,
+          "t_cum": 2.6426155056199656,
+          "region_group": "Other"
+        }
+      ]
+    },
+    "fe_differential": {
+      "spec": "Δπ = α_i + λ_t + β·(brent_yoy × exposure) + γ·gdp_growth",
+      "interpretation": "year FE absorb the common oil shock; β measures how pass-through DIFFERS with oil-rent exposure, not its level",
+      "coef": {
+        "oil_x_exposure": 0.03732409396824351,
+        "gdp_growth": -0.023669263552390678
+      },
+      "se_cluster": {
+        "oil_x_exposure": 0.0376845349167779,
+        "gdp_growth": 0.0344145175208796
+      },
+      "p_cluster": {
+        "oil_x_exposure": 0.3344079456114406,
+        "gdp_growth": 0.49990869049200004
+      },
+      "boot_ci": {
+        "oil_x_exposure": [
+          -0.03019830823803087,
+          0.13573863134110542
+        ],
+        "gdp_growth": [
+          -0.11007332694615485,
+          0.05263410367992586
+        ]
+      },
+      "boot_B": 2000,
+      "n": 560,
+      "clusters": 20,
+      "r2_within": 0.0030358543343923516
+    },
+    "descriptives": [
+      {
+        "country_code": "ARE",
+        "region_group": "GCC",
+        "exposure": 20.361230731960536,
+        "infl_mean": -0.66169094641031,
+        "infl_vol": 3.5543280431691184
+      },
+      {
+        "country_code": "BHR",
+        "region_group": "GCC",
+        "exposure": 17.84191198896368,
+        "infl_mean": 0.01084546645111882,
+        "infl_vol": 1.8324252152853273
+      },
+      {
+        "country_code": "BRA",
+        "region_group": "Other",
+        "exposure": 1.1236791894662088,
+        "infl_mean": -0.3703763035935255,
+        "infl_vol": 3.302502688993043
+      },
+      {
+        "country_code": "CHN",
+        "region_group": "Other",
+        "exposure": 1.8915742547099517,
+        "infl_mean": -0.2846067447338807,
+        "infl_vol": 2.352760255247367
+      },
+      {
+        "country_code": "DEU",
+        "region_group": "Other",
+        "exposure": 0.014518836163516971,
+        "infl_mean": 0.02489864447809759,
+        "infl_vol": 1.3625588836390623
+      },
+      {
+        "country_code": "EGY",
+        "region_group": "Arab (non-GCC)",
+        "exposure": 8.345768968700769,
+        "infl_mean": -0.3917154020311193,
+        "infl_vol": 5.944406805684328
+      },
+      {
+        "country_code": "FRA",
+        "region_group": "Other",
+        "exposure": 0.010345924732177766,
+        "infl_mean": -0.03590189451422216,
+        "infl_vol": 1.2208899308407293
+      },
+      {
+        "country_code": "GBR",
+        "region_group": "Other",
+        "exposure": 0.5667216106342651,
+        "infl_mean": 0.035561601802845164,
+        "infl_vol": 1.4691745030550376
+      },
+      {
+        "country_code": "IDN",
+        "region_group": "Other",
+        "exposure": 4.002064859028911,
+        "infl_mean": -0.9989741696691076,
+        "infl_vol": 5.582752172782725
+      },
+      {
+        "country_code": "IND",
+        "region_group": "Other",
+        "exposure": 0.9608195451449895,
+        "infl_mean": -0.22683802746350276,
+        "infl_vol": 2.5073329800211344
+      },
+      {
+        "country_code": "JOR",
+        "region_group": "Arab (non-GCC)",
+        "exposure": 0.007204937505834393,
+        "infl_mean": -0.17761390430619106,
+        "infl_vol": 3.880229248614659
+      },
+      {
+        "country_code": "JPN",
+        "region_group": "Other",
+        "exposure": 0.001680239415642486,
+        "infl_mean": 0.10468724082850209,
+        "infl_vol": 1.1309342496225043
+      },
+      {
+        "country_code": "KWT",
+        "region_group": "GCC",
+        "exposure": 39.25146767688475,
+        "infl_mean": -0.04110435620766933,
+        "infl_vol": 1.9540419304445433
+      },
+      {
+        "country_code": "MAR",
+        "region_group": "Arab (non-GCC)",
+        "exposure": 0.0038612562215345854,
+        "infl_mean": -0.07878989906519364,
+        "infl_vol": 1.904200290317497
+      },
+      {
+        "country_code": "OMN",
+        "region_group": "GCC",
+        "exposure": 33.775144344179004,
+        "infl_mean": 0.07435035842294095,
+        "infl_vol": 2.546391317705728
+      },
+      {
+        "country_code": "QAT",
+        "region_group": "GCC",
+        "exposure": 31.054356176120198,
+        "infl_mean": -0.04263094029491815,
+        "infl_vol": 3.9701492284536983
+      },
+      {
+        "country_code": "SAU",
+        "region_group": "GCC",
+        "exposure": 34.51055269753874,
+        "infl_mean": 0.028052757795923425,
+        "infl_vol": 2.3589937870252045
+      },
+      {
+        "country_code": "TUR",
+        "region_group": "Other",
+        "exposure": 0.112609706955096,
+        "infl_mean": -2.5552186060134288,
+        "infl_vol": 7.705550904076823
+      },
+      {
+        "country_code": "USA",
+        "region_group": "Other",
+        "exposure": 0.3110901008473103,
+        "infl_mean": 0.0006543216042021381,
+        "infl_vol": 1.6877095889523928
+      },
+      {
+        "country_code": "ZAF",
+        "region_group": "Other",
+        "exposure": 0.5564017722236659,
+        "infl_mean": -0.14305568895611345,
+        "infl_vol": 2.3150261175465148
+      }
+    ],
+    "winsor_bounds": [
+      -17.46989799823508,
+      8.81127450403069
+    ]
+  },
+  "rq3": {
+    "scenario_table": [
+      {
+        "group": "GCC",
+        "mean_oil_rents_gdp": 28.5,
+        "brent_shock_pct": -20,
+        "inflation_impact_pp": -0.58,
+        "ci_lo_pp": -0.92,
+        "ci_hi_pp": -0.24
+      },
+      {
+        "group": "GCC",
+        "mean_oil_rents_gdp": 28.5,
+        "brent_shock_pct": -10,
+        "inflation_impact_pp": -0.29,
+        "ci_lo_pp": -0.46,
+        "ci_hi_pp": -0.12
+      },
+      {
+        "group": "GCC",
+        "mean_oil_rents_gdp": 28.5,
+        "brent_shock_pct": 10,
+        "inflation_impact_pp": 0.29,
+        "ci_lo_pp": 0.12,
+        "ci_hi_pp": 0.46
+      },
+      {
+        "group": "GCC",
+        "mean_oil_rents_gdp": 28.5,
+        "brent_shock_pct": 20,
+        "inflation_impact_pp": 0.58,
+        "ci_lo_pp": 0.24,
+        "ci_hi_pp": 0.92
+      },
+      {
+        "group": "Arab_nonGCC",
+        "mean_oil_rents_gdp": 2.5,
+        "brent_shock_pct": -20,
+        "inflation_impact_pp": -0.74,
+        "ci_lo_pp": -0.93,
+        "ci_hi_pp": -0.55
+      },
+      {
+        "group": "Arab_nonGCC",
+        "mean_oil_rents_gdp": 2.5,
+        "brent_shock_pct": -10,
+        "inflation_impact_pp": -0.37,
+        "ci_lo_pp": -0.47,
+        "ci_hi_pp": -0.28
+      },
+      {
+        "group": "Arab_nonGCC",
+        "mean_oil_rents_gdp": 2.5,
+        "brent_shock_pct": 10,
+        "inflation_impact_pp": 0.37,
+        "ci_lo_pp": 0.28,
+        "ci_hi_pp": 0.47
+      },
+      {
+        "group": "Arab_nonGCC",
+        "mean_oil_rents_gdp": 2.5,
+        "brent_shock_pct": 20,
+        "inflation_impact_pp": 0.74,
+        "ci_lo_pp": 0.55,
+        "ci_hi_pp": 0.93
+      },
+      {
+        "group": "Other",
+        "mean_oil_rents_gdp": 0.8,
+        "brent_shock_pct": -20,
+        "inflation_impact_pp": -0.4,
+        "ci_lo_pp": -0.62,
+        "ci_hi_pp": -0.19
+      },
+      {
+        "group": "Other",
+        "mean_oil_rents_gdp": 0.8,
+        "brent_shock_pct": -10,
+        "inflation_impact_pp": -0.2,
+        "ci_lo_pp": -0.31,
+        "ci_hi_pp": -0.09
+      },
+      {
+        "group": "Other",
+        "mean_oil_rents_gdp": 0.8,
+        "brent_shock_pct": 10,
+        "inflation_impact_pp": 0.2,
+        "ci_lo_pp": 0.09,
+        "ci_hi_pp": 0.31
+      },
+      {
+        "group": "Other",
+        "mean_oil_rents_gdp": 0.8,
+        "brent_shock_pct": 20,
+        "inflation_impact_pp": 0.4,
+        "ci_lo_pp": 0.19,
+        "ci_hi_pp": 0.62
+      }
+    ],
+    "dashboard": [
+      {
+        "country_code": "JPN",
+        "country": "Japan",
+        "region_group": "Other",
+        "year": 2025,
+        "inflation_cpi": 3.17253034260247,
+        "gdp_growth": 1.19311288444599,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "KWT",
+        "country": "Kuwait",
+        "region_group": "GCC",
+        "year": 2025,
+        "inflation_cpi": 2.36195936682045,
+        "gdp_growth": 2.731825804492,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "QAT",
+        "country": "Qatar",
+        "region_group": "GCC",
+        "year": 2025,
+        "inflation_cpi": null,
+        "gdp_growth": 2.90166036660493,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "JOR",
+        "country": "Jordan",
+        "region_group": "Arab (non-GCC)",
+        "year": 2025,
+        "inflation_cpi": 1.76646490894205,
+        "gdp_growth": 2.82660839845745,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "TUR",
+        "country": "Turkiye",
+        "region_group": "Other",
+        "year": 2025,
+        "inflation_cpi": 34.8811700293777,
+        "gdp_growth": 3.60462514082589,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "HIGH INFLATION"
+      },
+      {
+        "country_code": "DEU",
+        "country": "Germany",
+        "region_group": "Other",
+        "year": 2025,
+        "inflation_cpi": 2.17178770949721,
+        "gdp_growth": 0.239578342117881,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "FRA",
+        "country": "France",
+        "region_group": "Other",
+        "year": 2025,
+        "inflation_cpi": 0.943824761520197,
+        "gdp_growth": 0.840949955479587,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "EGY",
+        "country": "Egypt, Arab Rep.",
+        "region_group": "Arab (non-GCC)",
+        "year": 2025,
+        "inflation_cpi": 14.0735136645933,
+        "gdp_growth": 4.39201068570188,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "HIGH INFLATION"
+      },
+      {
+        "country_code": "IDN",
+        "country": "Indonesia",
+        "region_group": "Other",
+        "year": 2025,
+        "inflation_cpi": 1.91333443295079,
+        "gdp_growth": 5.10808904438025,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "IND",
+        "country": "India",
+        "region_group": "Other",
+        "year": 2025,
+        "inflation_cpi": 2.39884954182294,
+        "gdp_growth": 7.56666179284244,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "SAU",
+        "country": "Saudi Arabia",
+        "region_group": "GCC",
+        "year": 2025,
+        "inflation_cpi": 2.03559944812264,
+        "gdp_growth": 4.50246560191663,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "GBR",
+        "country": "United Kingdom",
+        "region_group": "Other",
+        "year": 2025,
+        "inflation_cpi": 3.88306881625999,
+        "gdp_growth": 1.38844207858726,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "MAR",
+        "country": "Morocco",
+        "region_group": "Arab (non-GCC)",
+        "year": 2025,
+        "inflation_cpi": 0.701902154839544,
+        "gdp_growth": 4.59524349182247,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "OMN",
+        "country": "Oman",
+        "region_group": "GCC",
+        "year": 2025,
+        "inflation_cpi": 0.967741935483927,
+        "gdp_growth": 2.39787382295398,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "ZAF",
+        "country": "South Africa",
+        "region_group": "Other",
+        "year": 2025,
+        "inflation_cpi": 3.20550474112603,
+        "gdp_growth": 1.11462608103956,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "ARE",
+        "country": "United Arab Emirates",
+        "region_group": "GCC",
+        "year": 2025,
+        "inflation_cpi": 1.250865245598,
+        "gdp_growth": null,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "BRA",
+        "country": "Brazil",
+        "region_group": "Other",
+        "year": 2025,
+        "inflation_cpi": 5.01675279604836,
+        "gdp_growth": 2.2857464902475,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "CHN",
+        "country": "China",
+        "region_group": "Other",
+        "year": 2025,
+        "inflation_cpi": 0.0595646916565402,
+        "gdp_growth": 4.95994886240992,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "USA",
+        "country": "United States",
+        "region_group": "Other",
+        "year": 2025,
+        "inflation_cpi": null,
+        "gdp_growth": 2.16138195623856,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "stable"
+      },
+      {
+        "country_code": "BHR",
+        "country": "Bahrain",
+        "region_group": "GCC",
+        "year": 2025,
+        "inflation_cpi": -0.137708855447901,
+        "gdp_growth": 3.48137573668635,
+        "oil_rents_gdp": null,
+        "brent_yoy": -14.182728665685108,
+        "alert": "DEFLATION RISK"
+      }
+    ],
+    "mean_group_summary": {
+      "GCC": {
+        "mean_pass_through": 0.029143935617021156,
+        "se_across_countries": 0.00863493130698147,
+        "median": 0.032574464406994096,
+        "n_countries": 6,
+        "share_positive": 1.0
+      },
+      "Arab_nonGCC": {
+        "mean_pass_through": 0.03722256706178657,
+        "se_across_countries": 0.004844729345325147,
+        "median": 0.0384419769170699,
+        "n_countries": 3,
+        "share_positive": 1.0
+      },
+      "Other": {
+        "mean_pass_through": 0.02013038412573344,
+        "se_across_countries": 0.005432818892728917,
+        "median": 0.02642347361507947,
+        "n_countries": 11,
+        "share_positive": 0.8181818181818182
+      }
+    }
+  },
+  "figures": [
+    "reports/figures/fig1_us_nowcast.png",
+    "reports/figures/fig2_accuracy.png",
+    "reports/figures/fig3_coverage.png",
+    "reports/figures/fig4_oil_inflation.png",
+    "reports/figures/fig5_pass_through.png",
+    "reports/figures/fig6_scenarios.png"
+  ]
+}

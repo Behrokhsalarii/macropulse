@@ -1,0 +1,6 @@
+# MacroPulse — pinned environment (verified: Python 3.13.18)
+numpy==2.3.5
+pandas==2.2.3
+scipy==1.17.1
+matplotlib==3.11.2
+pytest==9.0.3

@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test-and-reproduce:
+    runs-on: ubuntu-latest
+    env:
+      PYTHONPATH: src
+      MPLCONFIGDIR: .mplconfig
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Unit tests
+        run: python -m pytest tests/ -q
+
+      - name: Reproduce analysis offline (raw data is committed)
+        run: |
+          python -m macropulse.data_prepare
+          python -m macropulse.run_all
+
+      - name: Sanity — report and results exist
+        run: test -s reports/FINAL_REPORT.md && test -s reports/results.json
+
+      - name: Upload generated report
+        uses: actions/upload-artifact@v4
+        with:
+          name: macropulse-report
+          path: |
+            reports/FINAL_REPORT.md
+            reports/results.json
+            reports/figures/
